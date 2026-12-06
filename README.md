@@ -11,9 +11,6 @@ Now I'm building the technical side of that experience: fraud detection with dat
 - **Security risk & GRC**: risk assessment, ISO 27001, GDPR, NIS2 / DORA
 - **Data-driven security**: using Python and SQL to turn data into risk insights
 
-### 🛠️ Currently building
-- A fraud detection project using machine learning on transaction data
-
 ### 🧰 Tools & skills
 - **Data & analysis:** `Python` `SQL` `Excel` `Looker`
 - **Fraud & risk platforms:** `SEON` `Accertify` `Persona` `Cloudflare`
