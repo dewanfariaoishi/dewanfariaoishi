@@ -15,8 +15,10 @@ Now I'm building the technical side of that experience: fraud detection with dat
 - A fraud detection project using machine learning on transaction data
 
 ### 🧰 Tools & skills
-`Python` `SQL` `Excel` `Looker` · Fraud platforms: `SEON` `Accertify` `Persona` · `Jira` `Salesforce` `Zendesk`
-
+- **Data & analysis:** `Python` `SQL` `Excel` `Looker`
+- **Fraud & risk platforms:** `SEON` `Accertify` `Persona` `Cloudflare`
+- **Workflow & CRM:** `Jira` `Salesforce` `Zendesk`
+  
 ### 📫 Get in touch
 [LinkedIn](https://www.linkedin.com/in/dewanfariaoishi08) · dewan.faria08@gmail.com
 
